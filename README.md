@@ -46,6 +46,6 @@ git clone https://github.com/rdas63573-gif/simple-counter-app.git
 
 ## Author
 
-Rahul Das
+Chiranjeet Das
 
 ⭐ If you like this project, give it a star!
